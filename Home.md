@@ -56,9 +56,9 @@ For this you will use git
  * In Linux use your package installation tool
 3. On Windows right click on the windows icon in the bottom right of your computer screen. Select **Run**.
 
-![Windows 10 Menu](/images/Windows10_menu.png)
+![Windows 10 Menu](images/Windows10_menu.png)
 
-![Popup Window](/images/Run.png) ==> ![Command Prompt](/images/Command_Prompt.png)
+![Popup Window](images/Run.png) ==>![Command Prompt](images/Command_Prompt.png)
  * For MacOS
  * For Linux
 
@@ -66,7 +66,7 @@ For this you will use git
 5. In your web browser go to https://github.com/aredshaw/DebtPayoff. (Create a GitHub account if you have not done this yet.) Then at the top right of the DebtPayoff page, click on **Fork**.
 6. On that same page just below that click on **Clone or Download** and then click on the clipboard icon to the right of the URL (web address). I circled where you should click in red.
 
- ![Clone or Download-Clipboard](/images/GitHub_Clone_Clipboard.png)
+ ![Clone or Download-Clipboard](images/GitHub_Clone_Clipboard.png)
 7. Go back to your command prompt and type:
 ```
 git clone {use CTRL-V here to paste the URL}.
