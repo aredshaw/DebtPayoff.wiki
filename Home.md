@@ -6,9 +6,9 @@ This wiki is for beginners. If you are not used to compiling and running a java 
 [Windows](#Contents for Windows) MacOS Linux
 
 ## Contents for Windows
-* [How do I install Java?](#How do I Install Java)
+* [How do I install Java?](#How do I install Java?)
 * [How do I configure Java?](#How do I configure Java?)
-* [How do I download DebtPayoff?](#How do I donload DebtPayoff)
+* [How do I download DebtPayoff?](#How do I download DebtPayoff?)
 * How do I compile DebtPayoff?
 * How do I run DebtPayoff?
 
