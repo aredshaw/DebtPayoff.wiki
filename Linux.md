@@ -13,7 +13,6 @@ This wiki is for beginners. If you are not used to compiling and running a java 
 * How do I run DebtPayoff?
 
 ## How do I install Java?
-#### Windows 10
 In order to compile and run a Java program, you must first install the JDK (Java Development Kit). Follow the steps below.
 1. Download the [JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html) from Oracle to your computer. (Java SE means standard edition. This is what you will use.)
 2. Install it by double clicking on the download. This will lead you through the installation to your machine.
