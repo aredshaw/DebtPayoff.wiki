@@ -3,7 +3,7 @@
 This wiki is for beginners. If you are not used to compiling and running a java program, this wiki will get you up and running. By the end, you should be able to run DebtPayoff from any platform.
 
 ## Chose your platform:
-##### Windows (this page) / [MacOS](MacOS) / [Linux](https://github.com/aredshaw/DebtPayoff/wiki/Linux.md)
+##### Windows (this page) / [MacOS](MacOS) / [Linux](https://github.com/aredshaw/DebtPayoff/wiki/Linux)
 
 ## This document will help you:
 * How do I install Java?
