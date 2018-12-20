@@ -5,7 +5,7 @@ This wiki is for beginners. If you are not used to compiling and running a java 
 ## Chose your platform:
 ##### Linux (this page) / [Windows](https://github.com/aredshaw/DebtPayoff/wiki) / [MacOS](MacOS)
 
-## This document will help you:
+## Contents:
 * How do I install Java?
 * How do I download DebtPayoff?
 * How do I compile DebtPayoff?
@@ -26,10 +26,15 @@ Really, there are two main ways you can download the source code for this progra
 2. Right-click on **DebtPayoff.java** and select **Save link as...**
 3. Select where you want to save the code and click **Save**.
 
+
+
+
+
 ### The developer's way
 1. First install git
-* Ubuntu: In a terminal, type `sudo apt install git`
-* Fedora: In a terminal, type `sudo dnf install git`
+* In a web browser go to https://git-scm.com/download/mac.
+* Download the application there.
+* Double-click on the downloaded program to install it.
 2. Using your terminal, navigate to where you want to save your files.
 3. In your web browser go to https://github.com/aredshaw/DebtPayoff. (Create a GitHub account if you have not done this yet.) Then at the top right of the DebtPayoff page, click on **Fork**.
 4. On that same page just below that click on **Clone or Download** and then click on the clipboard icon to the right of the URL (web address). I circled where you should click in red.
@@ -38,7 +43,7 @@ Really, there are two main ways you can download the source code for this progra
 
 5. Go back to your terminal and type:
 ```
-git clone {use CTRL-Shift-V here to paste the URL}.
+git clone {use Command-V here to paste the URL}.
 ```
 Here's an example:
 ```
