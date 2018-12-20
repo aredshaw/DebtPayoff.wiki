@@ -1,7 +1,5 @@
 # Welcome to the DebtPayoff wiki!
 
-## The MacOS documentation is still under construction. Ignore what you see below!
-
 This wiki is for beginners. If you are not used to compiling and running a java program, this wiki will get you up and running. By the end, you should be able to run DebtPayoff from any platform.
 
 ## Chose your platform:
