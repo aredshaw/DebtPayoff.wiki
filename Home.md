@@ -60,7 +60,7 @@ For this you will use git
 ```
 git clone {use CTRL-V here to paste the URL}.
 ```
-Here's an example:
+It may look something like this:
 ```
 git clone https://github.com/aredshaw/DebtPayoff.git
 ```
