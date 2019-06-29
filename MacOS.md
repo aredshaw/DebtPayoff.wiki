@@ -47,7 +47,7 @@ For this you will use git
 ```
 git clone {use CTRL-V here to paste the URL}.
 ```
-Here's an example:
+It may look something like this:
 ```
 git clone https://github.com/aredshaw/DebtPayoff.git
 ```
@@ -55,9 +55,7 @@ The whole project is now downloaded to your computer.
 
 ## How do I compile DebtPayoff?
 1. In the command prompt go into the DebtPayoff directory
-2. type: ```cd src```
-3. Inside the src directory type: ```javac DebtPayoff.java``` and hit enter
+2. type: ```cd DebtPayoff```
+3. Inside this directory type: ```javac DebtPayoff.java``` and hit enter
 
-If it compiles correctly, just ```type java Debtpayoff.class``` and the program will start.
-
-*Unfortunately this last part does not seem to work correctly. While I can compile it using NetBeans, I cannot do so successfully from the command line.*
+If it compiles correctly, just type ```java Debtpayoff``` and the program will start.
