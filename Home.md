@@ -71,4 +71,4 @@ The whole project is now downloaded to your computer.
 2. type: ```cd DebtPayoff```
 3. Inside this directory type: ```javac DebtPayoff.java``` and hit enter
 
-If it compiles correctly, just ```type java Debtpayoff``` and the program will start.
+If it compiles correctly, just type ```java Debtpayoff``` and the program will start.
